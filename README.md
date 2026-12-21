@@ -168,7 +168,7 @@ imagemage edit room.png "replace the circled lamp with a floor plant" --markup c
 ```
 
 **Flags:**
-- `-o, --output` - Output path for edited image (default: input_edited.png)
+- `-o, --output` - Output path for edited image (default: input-edited.png)
 - `-i, --input` - Additional images to compose (can be used multiple times)
 - `-f, --frugal` - Use the cheaper model (when perfection isn't the goal)
 - `--force` - Overwrite existing files without asking (live dangerously)
